@@ -1,5 +1,5 @@
 {
-    "name": "@liquid-js/sass-inline-svg",
+    "name": "@jbjanot/sass-inline-svg",
     "version": "3.0.0",
     "description": "A sass function that inlines svg files",
     "type": "module",
@@ -17,8 +17,11 @@
     "files": [
         "lib"
     ],
+    "engines": {
+        "node": ">=18.0.0"
+    },
     "peerDependencies": {
-        "sass": "^1.27.0"
+        "sass": "^1.97.2"
     },
     "dependencies": {
         "css-select": "^5.1.0",
@@ -48,7 +51,7 @@
         "mocha": "^11.0.1",
         "npm-check-updates": "^17.1.13",
         "rimraf": "^6.0.1",
-        "sass": "^1.83.1",
+        "sass": "^1.97.2",
         "source-map-support": "^0.5.21",
         "ts-node-maintained": "^10.9.4",
         "typedoc": "^0.27.6",
@@ -57,7 +60,7 @@
     },
     "scripts": {
         "build": "rimraf lib && tsc -p tsconfig.lib.json",
-        "test": "mocha -p",
+        "test": "npm run build && mocha -p",
         "start": "vite src",
         "lint": "eslint . --fix",
         "prepublishOnly": "npm run build",

@@ -1,13 +1,15 @@
-import { readFileSync } from 'fs'
-import { join } from 'path'
-import { suite, test } from '@testdeck/mocha'
-import { expect } from 'chai'
-import { compileString } from 'sass'
+import {readFileSync} from 'fs'
+import {dirname, join} from 'path'
+import {fileURLToPath} from 'url'
+import {suite, test} from '@testdeck/mocha'
+import {expect} from 'chai'
+import {compileString} from 'sass'
 import svgToTinyDataUri from 'mini-svg-data-uri'
-import { inliner } from './inliner.js'
-import { cleanNewLines } from './utils.js'
+import {inliner} from './inliner.js'
+import {cleanNewLines} from './utils.js'
 
-const fixturesPath = join(import.meta.dirname, '../test/fixtures')
+const __dirname = dirname(fileURLToPath(import.meta.url))
+const fixturesPath = join(__dirname, '../test/fixtures')
 
 @suite('Inliner')
 export class IndexTest {

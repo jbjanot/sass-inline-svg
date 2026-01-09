@@ -503,7 +503,7 @@ __metadata:
     mocha: "npm:^11.0.1"
     npm-check-updates: "npm:^17.1.13"
     rimraf: "npm:^6.0.1"
-    sass: "npm:^1.83.1"
+    sass: "npm:^1.97.2"
     source-map-support: "npm:^0.5.21"
     svgo: "npm:^3.3.2"
     ts-node-maintained: "npm:^10.9.4"
@@ -511,7 +511,7 @@ __metadata:
     typescript: "npm:^5.7.3"
     typescript-eslint: "npm:^8.19.1"
   peerDependencies:
-    sass: ^1.27.0
+    sass: ^1.97.2
   languageName: unknown
   linkType: soft
 
@@ -5336,9 +5336,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sass@npm:^1.83.1":
-  version: 1.83.1
-  resolution: "sass@npm:1.83.1"
+"sass@npm:^1.97.2":
+  version: 1.97.2
+  resolution: "sass@npm:1.97.2"
   dependencies:
     "@parcel/watcher": "npm:^2.4.1"
     chokidar: "npm:^4.0.0"
@@ -5349,7 +5349,7 @@ __metadata:
       optional: true
   bin:
     sass: sass.js
-  checksum: 10/ee4ea5573faddeed375479eda6ac87a6f34dc6fc5391c6cc2743993f24827f4709f950fba6ef1ad0694215a1df40d43f4ed9006327daa3743c8e3ad1979d3c32
+  checksum: 10/a6b27e6a75bc8eedf0ce941a86e996f4a477640dfd214ecdcee5e8d7dca054bb03070974690b7f988a99ea729983cd8ddcdbb887bd068c73fde2d0010d835064
   languageName: node
   linkType: hard
 
