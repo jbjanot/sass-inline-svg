@@ -6,14 +6,15 @@ import importPlugin from 'eslint-plugin-import'
 import jsdocPlugin from 'eslint-plugin-jsdoc'
 import _preferArrowPlugin from 'eslint-plugin-prefer-arrow-functions'
 import unusedImportsPlugin from 'eslint-plugin-unused-imports'
-import { config, parser } from 'typescript-eslint'
+import { parser } from 'typescript-eslint'
+import { defineConfig } from 'eslint/config'
 
 /** @type {any} */
 const preferArrowPlugin = 'default' in _preferArrowPlugin
     ? _preferArrowPlugin['default']
     : _preferArrowPlugin
 
-export default config(
+export default defineConfig([
     {
         ignores: ['lib', 'node_modules', 'coverage', 'docs', '.yarn', '.husky', 'tmp']
     },
@@ -30,7 +31,6 @@ export default config(
         languageOptions: {
             parser,
             parserOptions: {
-                project: 'tsconfig.json',
                 projectService: {
                     allowDefaultProject: ['.*']
                 }
@@ -300,4 +300,4 @@ export default config(
             '@typescript-eslint/no-require-imports': 'off'
         }
     }
-)
+])

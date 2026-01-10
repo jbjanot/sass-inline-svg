@@ -11,10 +11,10 @@ export function encode(content: Buffer, format: EncodingFormat) {
     content = cleanNewLines(content)
     switch (format) {
         case 'uri':
-            return new SassString(`url("${svgToTinyDataUri(content.toString('utf8'))}")`)
+            return new SassString(`url("${svgToTinyDataUri(content.toString('utf8'))}")`, { quotes: false })
 
         case 'base64':
-            return new SassString(`url("data:image/svg+xml;base64,${content.toString('base64')}")`)
+            return new SassString(`url("data:image/svg+xml;base64,${content.toString('base64')}")`, { quotes: false })
 
         default:
             throw new Error(`encodingFormat ${format} is not supported`)

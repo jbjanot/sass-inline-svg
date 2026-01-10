@@ -24,7 +24,7 @@ export class IndexTest {
         const expectedResult = cleanNewLines(readFileSync(join(fixturesPath, 'test.svg'))).toString('base64')
 
         expect(result.css).to.equal(`.sass {
-  background: 'url("data:image/svg+xml;base64,${expectedResult}")';
+  background: url("data:image/svg+xml;base64,${expectedResult}");
 }`)
     }
 
@@ -41,7 +41,7 @@ export class IndexTest {
         const expectedResult = svgToTinyDataUri(readFileSync(join(fixturesPath, 'test.svg')).toString('utf8'))
 
         expect(result.css).to.equal(`.sass {
-  background: "url(\\"${expectedResult}\\")";
+  background: url("${expectedResult}");
 }`)
     }
 
@@ -56,7 +56,7 @@ export class IndexTest {
         const expectedResult = Buffer.from('<svg height="210" width="400"><path fill="#000" d="M150 0L75 200h150z"/></svg>\n', 'utf8').toString('base64')
 
         expect(result.css).to.equal(`.sass {
-  background: 'url("data:image/svg+xml;base64,${expectedResult}")';
+  background: url("data:image/svg+xml;base64,${expectedResult}");
 }`)
     }
 
@@ -71,7 +71,7 @@ export class IndexTest {
         const expectedResult = Buffer.from('<svg height="210" width="400"><path fill="rgba(0, 0, 0, 0.5)" d="M150 0L75 200h150z"/></svg>\n', 'utf8').toString('base64')
 
         expect(result.css).to.equal(`.sass {
-  background: 'url("data:image/svg+xml;base64,${expectedResult}")';
+  background: url("data:image/svg+xml;base64,${expectedResult}");
 }`)
     }
 
@@ -88,7 +88,7 @@ export class IndexTest {
         const expectedResult = Buffer.from('<svg width="400" height="210"><path fill="red" d="M150 0 75 200h150Z"/></svg>', 'utf8').toString('base64')
 
         expect(result.css).to.equal(`.sass {
-  background: 'url("data:image/svg+xml;base64,${expectedResult}")';
+  background: url("data:image/svg+xml;base64,${expectedResult}");
 }`)
     }
 
@@ -105,7 +105,7 @@ export class IndexTest {
         const expectedResult = Buffer.from('<svg width="400" height="210"><path fill="#fff" d="M150 0 75 200h150Z"/></svg>', 'utf8').toString('base64')
 
         expect(result.css).to.equal(`.sass {
-  background: 'url("data:image/svg+xml;base64,${expectedResult}")';
+  background: url("data:image/svg+xml;base64,${expectedResult}");
 }`)
     }
 }

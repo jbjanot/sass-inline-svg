@@ -21,7 +21,7 @@
         "node": ">=18.0.0"
     },
     "peerDependencies": {
-        "sass": "^1.97.2"
+        "sass": "^1.78.0"
     },
     "dependencies": {
         "css-select": "^5.1.0",
@@ -47,11 +47,10 @@
         "eslint-plugin-jsdoc": "^50.6.1",
         "eslint-plugin-prefer-arrow-functions": "^3.6.1",
         "eslint-plugin-unused-imports": "^4.1.4",
-        "husky": "^9.1.7",
         "mocha": "^11.0.1",
         "npm-check-updates": "^17.1.13",
         "rimraf": "^6.0.1",
-        "sass": "^1.97.2",
+        "sass": "1.78.0",
         "source-map-support": "^0.5.21",
         "ts-node-maintained": "^10.9.4",
         "typedoc": "^0.27.6",
@@ -64,7 +63,7 @@
         "start": "vite src",
         "lint": "eslint . --fix",
         "prepublishOnly": "npm run build",
-        "prepare": "husky && npm run build",
+        "prepare": "npm run build",
         "release": "git diff --exit-code && commit-and-tag-version && git push --follow-tags origin",
         "docs": "typedoc",
         "prepack": "clean-package",
