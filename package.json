@@ -1,6 +1,6 @@
 {
-    "name": "@jbjanot/sass-inline-svg",
-    "version": "3.0.0",
+    "name": "@liquid-js/sass-inline-svg",
+    "version": "3.0.1",
     "description": "A sass function that inlines svg files",
     "type": "module",
     "main": "./lib/index.js",
