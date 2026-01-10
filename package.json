@@ -64,7 +64,7 @@
         "start": "vite src",
         "lint": "eslint . --fix",
         "prepublishOnly": "npm run build",
-        "prepare": "husky",
+        "prepare": "husky && npm run build",
         "release": "git diff --exit-code && commit-and-tag-version && git push --follow-tags origin",
         "docs": "typedoc",
         "prepack": "clean-package",
